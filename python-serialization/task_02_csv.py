@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
- 
 """A module that read a csv file and convert it to a json file."""
 
 import csv
